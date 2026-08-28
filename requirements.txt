@@ -1,4 +1,3 @@
-# EE 467 Final Project - DGA Detection Using Machine Learning
 # Install with: pip install -r requirements.txt
 
 datasets>=2.14.0
